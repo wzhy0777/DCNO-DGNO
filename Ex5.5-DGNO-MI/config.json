@@ -1,0 +1,15 @@
+{
+  "n": 9600,
+  "test": 200,
+  "train_grid": 110,
+  "eval_grid": 150,
+  "width": 96,
+  "rank": 1024,
+  "freq": 10.0,
+  "growth": 0.5,
+  "lr": 0.001,
+  "steps": 8000,
+  "lbfgs_steps": 50,
+  "batch": 256,
+  "stages": 8
+}
